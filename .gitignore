@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Allow example environment file
+!.env.example
+
+# IDE
+.vscode/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Databases
+*.db
+*.sqlite3
+
+# Datasets
+datasets/raw/
+datasets/processed/
+
+# Trained models
+*.joblib
+*.pkl
+*.h5
+*.keras
+*.pt
+*.pth
